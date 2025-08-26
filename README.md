@@ -1,4 +1,4 @@
-# Wi-Fi Intrusion Detection
+# Wi-Fi Intrusion Prevention
 
 ## 👥 Team Members
 
@@ -14,14 +14,14 @@
 
 ## 📌 Overview
 
-This project builds an **Intrusion Detection System (IDS)** that captures Wi-Fi packets, extracts tabular features, and classifies them using a **two-stage LightGBM pipeline**.
+This project builds an **Intrusion Prevention System (IPS)** that captures Wi-Fi packets, extracts tabular features, and classifies them using a **two-stage LightGBM pipeline**.
 It provides **real-time monitoring, attack statistics, and mitigation actions** through a **dashboard**, and integrates a **RAG module** to summarize results and explain the meaning of different attacks.
 
 ---
 
 ## 🎯 Target Attack Types
 
-The IDS detects and classifies the following **six Wi-Fi attack types**:
+The IPS detects, Prevention and classifies the following **six Wi-Fi attack types**:
 
 - **SSDP**
 - **Evil_Twin**
@@ -121,7 +121,7 @@ This makes the IDS **explainable** and easy for operators to interpret.
 
 ## ✅ Final Output
 
-- **Two-stage LightGBM IDS** for real-time Wi-Fi attack detection.
+- **Two-stage LightGBM IPS** for real-time Wi-Fi attack detection and Prevention.
 - **Dashboard** with live monitoring and RAG-powered summaries.
 - Operators can see:
 
